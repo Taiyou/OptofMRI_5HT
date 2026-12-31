@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use these analyses, please cite the article below."
+type: software
+title: "OptofMRI_5HT"
+authors:
+  - family-names: Hamada
+    given-names: Hiro Taiyo
+    orcid: "https://orcid.org/0000-0002-7919-9125"
+repository-code: "https://github.com/Taiyou/OptofMRI_5HT"
+preferred-citation:
+  type: article
+  title: "Optogenetic activation of dorsal raphe serotonin neurons induces brain-wide activation"
+  authors:
+    - family-names: Hamada
+      given-names: Hiro Taiyo
+      orcid: "https://orcid.org/0000-0002-7919-9125"
+    - family-names: Abe
+      given-names: Yoshifumi
+    - family-names: Takata
+      given-names: Norio
+      orcid: "https://orcid.org/0000-0003-2754-8562"
+    - family-names: Taira
+      given-names: Masakazu
+    - family-names: Tanaka
+      given-names: Kenji F.
+      orcid: "https://orcid.org/0000-0003-2511-0057"
+    - family-names: Doya
+      given-names: Kenji
+  journal: Nature Communications
+  volume: 15
+  start: 4152
+  year: 2024
+  doi: "10.1038/s41467-024-48489-6"

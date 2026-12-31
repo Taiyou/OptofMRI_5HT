@@ -1,199 +1,134 @@
-# OptofMRI5HT [Hamada et al., Nat Commu, 2024]
+# OptofMRI_5HT
 
-[Summary by DeepWiki](https://deepwiki.com/Taiyou/OptofMRI_5HT/1-overview)
+[![Nature Communications article](https://img.shields.io/badge/Nature_Communications-15%2C_4152-20566b.svg)](https://doi.org/10.1038/s41467-024-48489-6)
+[![bioRxiv preprint v6](https://img.shields.io/badge/bioRxiv-2022.08.07.503074v6-b31b1b.svg)](https://www.biorxiv.org/content/10.1101/2022.08.07.503074v6)
+[![OpenNeuro dataset](https://img.shields.io/badge/OpenNeuro-ds005077-2168ac.svg)](https://openneuro.org/datasets/ds005077)
+[![Zenodo code archive](https://img.shields.io/badge/Zenodo-10956557-087e8b.svg)](https://doi.org/10.5281/zenodo.10956557)
+[![Archived code license](https://img.shields.io/badge/Archived_code-CC_BY_4.0-477a42.svg)](#licenses)
 
-This is the code repository for the project about optogenetic fMRI stimulating dorsal raphe serotonin neurons [Hamada et al., Nat Commu, 2024].
-The dataset is also available from Openneuro [(project ID: optofMRI_DRN)](https://openneuro.org/datasets/ds005077) 
+Analysis code and processed data for **[Optogenetic activation of dorsal raphe serotonin neurons induces brain-wide activation](https://doi.org/10.1038/s41467-024-48489-6)**, Hamada et al., *Nature Communications* **15**, 4152 (2024).
 
-Findings of the works
-1. Functional map of serotonergic activation by optogenetics, including reward-related network
-2. General anesthetics, isoflurane, reverses brain-wide activation by DRN stimulation
-3. Functional map was correlated with structural density.
-4. The expression of 5-HT receptors and structural density can explain the functional maps.
-5. General anesthetics may change receptor response.
+We used optogenetic fMRI to map how the mouse brain responds to stimulation of serotonin (5-HT) neurons in the dorsal raphe nucleus (DRN) during wakefulness and under isoflurane anesthesia.
 
-<img width="807" alt="optofMRI_main" src="https://github.com/Taiyou/OptofMRI_5HT/assets/2386591/490f1ad7-4e41-49c4-84ff-2c9210a0a63f">
+[Findings](#findings) · [Data](#data) · [Quick start](#quick-start) · [Figure guide](#figure-guide) · [Resources](#resources) · [Citation](#citation) · [Licenses](#licenses) · [DeepWiki](https://deepwiki.com/Taiyou/OptofMRI_5HT/1-overview)
 
-## Experiments
-The experiment is composed of four sessions.
-- Session 1. in awake state 
-- Session 2. in awake state (replication)
-- Session 3. in anesthesia
-- Session 4. in awake state
+## Findings
 
-<img width="1062" alt="スクリーンショット 2022-08-08 12 20 33" src="https://user-images.githubusercontent.com/2386591/183331826-1c81c660-2095-46f1-b9bc-14715fc2956c.png">
+- In awake mice, stimulation activated regions across the brain, including the medial prefrontal cortex, striatum, and ventral tegmental area.
+- Under isoflurane, the same stimulation reduced activity in many regions, including the hippocampal complex.
+- Regional differences in the fMRI response were associated with the density of serotonergic projections and the expression of 5-HT receptor genes.
+
+<img width="807" alt="Brain-wide responses to optogenetic stimulation of DRN serotonin neurons" src="https://github.com/Taiyou/OptofMRI_5HT/assets/2386591/490f1ad7-4e41-49c4-84ff-2c9210a0a63f">
 
 ## Data
-- 1. Time Series of each session
-- 2. beta values of each session
-- 3. ROIs: 28 Regions of Interest (ROIs)
 
-(Raw data will be available from Openneuro soon.)
+The [OpenNeuro dataset `optofMRI_DRN`](https://openneuro.org/datasets/ds005077) contains the raw MRI data for 14 mice. The study included four sessions. Sessions 1 and 2 tested awake mice, session 3 used isoflurane anesthesia, and session 4 returned to the awake condition.
 
-## Prerequisite
-For this study, we introduced the following software tools.
+<img width="1062" alt="Experimental design for the four fMRI sessions" src="https://user-images.githubusercontent.com/2386591/183331826-1c81c660-2095-46f1-b9bc-14715fc2956c.png">
 
-<table>
-  <tr>
-    <td colspan="5">Software List</td>
-  </tr>
-  <tr>
-    <th>ID</th>
-    <th>Name</th>
-    <th>Contributor</th>
-    <th>Purpose</th>
-    <th>URLs</th>
-  </tr>
-  <tr>
-    <td>1</td>
-    <td>Statistical Parametric Mapping 12(SPM12)</td>
-    <td>The Wellcome Centre for Human Neuroimaging, UCL</td>
-    <td>MRI data analysis</td>
-    <td>https://www.fil.ion.ucl.ac.uk/spm</td>    
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>MarsBaR region of interest toolbox for SPM</td>
-    <td> </td>
-    <td>Brain Reference Registration</td>
-    <td>http://marsbar.sourceforge.net/</td>  
-  </tr>
-  <tr>
-    <td>3</td>
-    <td>MRIcroGL</td>
-    <td>Chris Rorden, Neuropsychology Lab, University of South Carolina</td>
-    <td>3D visualization of MRI data</td>
-    <td>https://www.nitrc.org/projects/mricrogl/</td>  
-  </tr>
-  <tr>
-    <td>4</td>
-    <td>Probabilistic Threshold-free Cluster Enhancement (pTFCE) [1]</td>
-    <td>Tamás Spisák</td>
-    <td>A cluster-enhancement method</td>
-    <td>https://spisakt.github.io/pTFCE/</td>  
-  </tr>
-  <tr>
-    <td>5</td>
-    <td>Allen Brain Atlas</td>
-    <td>Allen Brain Institutes</td>
-    <td>Reference atlas, 5HT projection map, 5HT receptor gene expressions</td>
-    <td>https://portal.brain-map.org/</td>  
-  </tr>
-  <tr>
-    <td>6</td>
-    <td>Templates for In Vivo Mouse Brain [2]</td>
-    <td>Keigo Hikishima (k-hikishima@ aist.go.jp)</td>
-    <td>Mouse brain templates for registration and normalization</td>
-    <td>https:// www.nitrc.org/ projects/tpm_mouse</td>  
-  </tr>
-  <tr>
-    <td>7</td>
-    <td>Gramm [3]</td>
-    <td>Pierre Morel</td>
-    <td>Visualization of Plotting</td>
-    <td>https://github.com/piermorel/gramm</td>  
-  </tr>
-  <tr>
-    <td>8</td>
-    <td>in-house analysis programs</td>
-    <td>Hiro Taiyo Hamada (hiroaki.hamada@oist.jp)</td>
-    <td>Analysis for time series, Behavioral analysis</td>
-    <td>https://github.com/Taiyou/OptofMRI_5HT</td>  
-  </tr>
-  <tr>
-    <td>9</td>
-    <td>MATLAB2020b</td>
-    <td>MathWorks</td>
-    <td>Main analyses and data visualization</td>
-    <td>https://mathworks.com/</td>  
-  </tr>
-  <tr>
-    <td>10</td>
-    <td>A CBV opfMRI dataset</td>
-    <td>Joanes Grandjean</td>
-    <td>Analysis for functional maps</td>
-    <td>https://doi.org/10.18112/openneuro.ds001541.v1.1.2
-https://doi.org/10.34973/raa0-5z29</td>  
-  </tr> 
-</table>
+| Repository folder | Contents |
+| --- | --- |
+| [`data/`](data/) | Preprocessed time series for each session and contrast estimates in [`COPEResults/`](data/COPEResults/) |
+| [`ROIs/`](ROIs/) | Masks for 28 regions of interest |
+| [`5HTR/`](5HTR/) | Serotonin receptor expression and projection maps |
+| [`figures/`](figures/) | Analysis outputs organized by figure |
 
-# Program
-Please install and make a path to [Gramm](https://github.com/piermorel/gramm) prior to running the codes.
+## Quick start
 
-```MATLAB
-% check if all codes are functional.
-run_allcodes
-```
+Use MATLAB R2020b or later with the Statistics and Machine Learning Toolbox and [Gramm](https://github.com/piermorel/gramm). To start with Fig. 2b, open MATLAB in the repository root and replace the example path with your local Gramm directory.
 
-1. Allen Brain Atlas
-
-![AllenAtlasCreation](https://user-images.githubusercontent.com/2386591/186835611-04562f9d-765d-4a94-9f04-854ccd046280.png)
-
-- AllenBrainAtlas/AllenAtlasNorm.r
-- AllenBrainAtlas/TemplateNorm.r 
-
-2. Figure 2b, Figure 5a, Supplementary Figure S4
-```MATLAB
+```matlab
+addpath(genpath('/path/to/gramm'))
+addpath(fullfile(pwd, 'programs'))
 main_COPE_session1_TestandPlot
 ```
 
-3. Figure 3c
-```MATLAB
-main_COPE_session34_TestandPlot
-```
+For other panels, choose a script below. [`run_allcodes.m`](run_allcodes.m) lists the batch sequence. The atlas scripts, Python notebook, and motion checks run separately.
 
-4. Figure 3d & Supplementary Figure S11
-```MATLAB
-visualizeAllTimeSeriesSession3vs4
-```
-  
-5. Figure 4b-c, Figure 5b-d, Table 3 & Supplementary Table TS3
-```MATLAB
- main_corr5HTprojAndCOPE
-```
+> [!NOTE]
+> Run the batch in a working copy. Some scripts overwrite files under `data/COPEResults/` and `figures/`. The Fig. S7 script calls a paired test on groups of unequal size, which can interrupt the batch.
 
-6. Supplementary Figure S5 & S6
-```MATLAB
-visualizeAllTimeSeriesSession1st
-```
+## Figure guide
 
-7. Supplementary Figure S7
-```MATLAB
-supp_contrastBetweenSession1vs2
-```
+| Figures and tables | Script or notebook |
+| --- | --- |
+| Fig. 2b, Fig. 5a, Fig. S4 | [`main_COPE_session1_TestandPlot.m`](main_COPE_session1_TestandPlot.m) |
+| Fig. 3c | [`main_COPE_session34_TestandPlot.m`](main_COPE_session34_TestandPlot.m) |
+| Fig. 3d, Fig. S11 | [`visualizeAllTimeSeriesSession3vs4.m`](visualizeAllTimeSeriesSession3vs4.m) |
+| Figs. 4b–c and 5b–d, Table 3, Supplementary Table TS3 | [`main_corr5HTprojAndCOPE.m`](main_corr5HTprojAndCOPE.m) |
+| Figs. S5–S6 | [`visualizeAllTimeSeriesSession1st.m`](visualizeAllTimeSeriesSession1st.m) |
+| Fig. S7 | [`supp_contrastBetweenSession1vs2.m`](supp_contrastBetweenSession1vs2.m) |
+| Figs. S8a–b and S9 | [`supp_consistencyBetweenSession1AndSession2.m`](supp_consistencyBetweenSession1AndSession2.m) |
+| Fig. S8c–d | [`supp_peaktimingANDBOLDconsistency.m`](supp_peaktimingANDBOLDconsistency.m) |
+| Fig. S14 | [`suppS14_extraction_TSdata_madino.m`](suppS14_extraction_TSdata_madino.m) |
+| Fig. S15 | [`5HTR_correlation_plot.ipynb`](5HTR_correlation/5HTR_correlation_plot.ipynb) |
 
-8. Supplementary Figure S8 a-b & S9
-```MATLAB
-supp_consistencyBetweenSession1AndSession2
-```
+### Atlas registration
 
-9. Supplementary Figure S8 c-d
-```MATLAB
-supp_peaktimingANDBOLDconsistency
-```
+See [`AllenAtlasNorm.r`](AllenBrainAtlas/AllenAtlasNorm.r) and [`TemplateNorm..R`](AllenBrainAtlas/normalization/TemplateNorm..R) for the registration workflow using R and ANTsR. The atlas volume in [`normalization/`](AllenBrainAtlas/normalization/) uses Git LFS.
 
-10. Supplementary Figure S14
-```MATLAB
-suppS14_extraction_TSdata_madino
-```
+![Allen Brain Atlas registration workflow](https://user-images.githubusercontent.com/2386591/186835611-04562f9d-765d-4a94-9f04-854ccd046280.png)
 
-11. Supplementary Figure S15
+### Motion checks
 
-- 5HTR_correlation_plot.ipynb
+Run these commands from the repository root in MATLAB.
 
-12. Appendix
-```MATLAB
-% Motion Artefacts
+```matlab
 cd motion_artefacts
 run_session1MACheck
 run_session2MACheck
-run_session3MACheck
-run_session4MACheck
-run_comparison_ane1stVSane2nd
+run_session3MCheck
+run_session4MCheck
+run_comparison_Session3VSSession4
+cd ..
 ```
 
-# Reference
+## Resources
+
+| Resource | Use in this study |
+| --- | --- |
+| [MATLAB R2020b](https://www.mathworks.com/products/matlab.html) and [Gramm](https://github.com/piermorel/gramm) by Pierre Morel [3] | Analysis and plotting |
+| [SPM12](https://www.fil.ion.ucl.ac.uk/spm/) (UCL) and [MarsBaR](https://marsbar.sourceforge.net/) | MRI preprocessing and region-of-interest analysis |
+| [MRIcroGL](https://www.nitrc.org/projects/mricrogl/) by Chris Rorden | 3D visualization |
+| [Probabilistic TFCE](https://spisakt.github.io/pTFCE/) by Tamás Spisák [1] | Cluster enhancement |
+| [Allen Brain Atlas](https://portal.brain-map.org/) | Reference atlas, projection density, and receptor gene expression |
+| [Templates for In Vivo Mouse Brain](https://www.nitrc.org/projects/tpm_mouse/) by Keigo Hikishima et al. [2] | Registration and normalization |
+| [CBV optogenetic fMRI dataset](https://doi.org/10.18112/openneuro.ds001541.v1.1.2) and [stimulation timing data](https://doi.org/10.34973/raa0-5z29) | Comparison of functional maps using data from Joanes Grandjean and colleagues |
+
+## Citation
+
+Please cite the published article when using these analyses. GitHub's **Cite this repository** option uses [`CITATION.cff`](CITATION.cff).
+
+```bibtex
+@article{hamada2024optogenetic,
+  author  = {Hamada, Hiro Taiyo and Abe, Yoshifumi and Takata, Norio and
+             Taira, Masakazu and Tanaka, Kenji F. and Doya, Kenji},
+  title   = {Optogenetic activation of dorsal raphe serotonin neurons induces brain-wide activation},
+  journal = {Nature Communications},
+  year    = {2024},
+  volume  = {15},
+  pages   = {4152},
+  doi     = {10.1038/s41467-024-48489-6}
+}
+```
+
+The [bioRxiv preprint](https://doi.org/10.1101/2022.08.07.503074) first appeared on 8 August 2022. [Version 6](https://www.biorxiv.org/content/10.1101/2022.08.07.503074v6) was posted on 27 April 2024, before [journal publication](https://doi.org/10.1038/s41467-024-48489-6) on 16 May 2024.
+
+If you reuse the archived code or raw MRI data, cite the matching [Zenodo record](https://doi.org/10.5281/zenodo.10956557) or [OpenNeuro snapshot](https://doi.org/10.18112/openneuro.ds005077.v1.0.2).
+
+## Licenses
+
+| Resource | Published terms |
+| --- | --- |
+| [Code archive on Zenodo](https://doi.org/10.5281/zenodo.10956557) · [`optofMRI` release](https://github.com/Taiyou/OptofMRI_5HT/tree/optofMRI) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [OpenNeuro ds005077, version 1.0.2](https://doi.org/10.18112/openneuro.ds005077.v1.0.2) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Nature Communications article](https://doi.org/10.1038/s41467-024-48489-6) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [bioRxiv preprint, version 6](https://www.biorxiv.org/content/10.1101/2022.08.07.503074v6) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+The Zenodo license covers the archived release. This repository does not specify a blanket license for later additions to `main`. Third-party materials retain their own terms, including the BSD 3-Clause notices in [`Violin.m`](behavioralExp/Violin.m) and [`violinplot.m`](behavioralExp/violinplot.m).
+
+## References
+
 1. Spisák, T., Spisák, Z., Zunhammer, M., Bingel, U., Smith, S., Nichols, T., & Kincses, T. (2019). Probabilistic TFCE: A generalized combination of cluster size and voxel intensity to increase statistical power. NeuroImage, 185, 12–26. https://doi.org/10.1016/j.neuroimage.2018.09.078
 2. Hikishima, K., Komaki, Y., Seki, F., Ohnishi, Y., Okano, H. J., & Okano, H. (2017). In vivo microscopic voxel-based morphometry with a brain template to characterize strain-specific structures in the mouse brain. Scientific reports, 7(1), 85. https://doi.org/10.1038/s41598-017-00148-1
 3. Morel, (2018). Gramm: grammar of graphics plotting in Matlab. Journal of Open Source Software, 3(23), 568, https://doi.org/10.21105/joss.00568
-4. Hamada H.T.*, Abe Y.,  Takata N., Taira M, Tanaka F.K., and Doya K*. Optogenetic activation of dorsal raphe serotonin neurons induces brain-wide activation. Nat Commu, 15, 4152. https://doi.org/10.1038/s41467-024-48489-6 [Preprint](https://www.biorxiv.org/content/10.1101/2022.08.07.503074v6) [Dataset](https://openneuro.org/datasets/ds005077) [Codes](https://github.com/Taiyou/OptofMRI_5HT)
