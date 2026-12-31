@@ -10,7 +10,21 @@ Analysis code and processed data for **[Optogenetic activation of dorsal raphe s
 
 We used optogenetic fMRI to map how the mouse brain responds to stimulation of serotonin (5-HT) neurons in the dorsal raphe nucleus (DRN) during wakefulness and under isoflurane anesthesia.
 
-[Findings](#findings) · [Data](#data) · [Quick start](#quick-start) · [Figure guide](#figure-guide) · [Resources](#resources) · [Citation](#citation) · [Licenses](#licenses) · [DeepWiki](https://deepwiki.com/Taiyou/OptofMRI_5HT/1-overview)
+[BOLD videos](#bold-videos) · [Findings](#findings) · [Data](#data) · [Quick start](#quick-start) · [Figure guide](#figure-guide) · [Resources](#resources) · [Citation](#citation) · [Licenses](#licenses) · [DeepWiki](https://deepwiki.com/Taiyou/OptofMRI_5HT/1-overview)
+
+## BOLD videos
+
+Select a preview to open the full 30-second video. Warm colors show increases in BOLD signal relative to the 20-second baseline. Cool colors show decreases.
+
+| Awake vs. isoflurane anesthesia | First vs. later stimulation |
+| :---: | :---: |
+| [![Awake mice show an early increase in regional BOLD signal, while many regions show a decrease under anesthesia.](videos/BOLD_awake_vs_anesthesia.gif)](videos/BOLD_awake_vs_anesthesia.mp4) | [![The first trial evokes a larger BOLD response than the average of trials 2–5 in awake mice.](videos/BOLD_first_vs_later.gif)](videos/BOLD_first_vs_later.mp4) |
+| Session 4 (top) and session 3 (bottom), averaged over five trials each. | Session 1, first trial (top) and mean of trials 2–5 (bottom). |
+| [Download MP4 · 1080p](videos/BOLD_awake_vs_anesthesia.mp4?raw=true) | [Download MP4 · 1080p](videos/BOLD_first_vs_later.mp4?raw=true) |
+
+Both videos show blue-light runs at 4× speed. The colors represent regional means on a [mouse T2 template](https://doi.org/10.1038/s41598-017-00148-1), with no statistical threshold. The trace averages all 28 regions equally. Each video has its own color scale.
+
+The awake–anesthesia comparison uses all eight transgenic mice with [session 3](data/session3/) and [session 4](data/session4/) time series. Supplementary Fig. S11 reports seven mice. The second video uses all eight transgenic mice in [session 1](data/session1/).
 
 ## Findings
 
