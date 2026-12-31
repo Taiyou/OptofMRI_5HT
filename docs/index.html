@@ -22,16 +22,25 @@
 <div class="gallery">
 <div class="screen">
 <video id="player" controls playsinline preload="none" aria-label="3D brain, awake and anesthetized mice" poster="videos/BOLD_mouse_3D.jpg" src="videos/BOLD_mouse_3D.mp4"><a href="videos/BOLD_mouse_3D.mp4">Open 3D movie</a></video>
-<div class="caption"><strong id="caption" aria-live="polite">3D brain · Awake vs. anesthesia</strong><a id="download" href="videos/BOLD_mouse_3D.mp4" download>Download MP4 ↓</a></div>
+<div id="embed"></div>
+<div class="movie-tools">
+<div class="source" role="group" aria-label="Playback source" hidden>
+<button id="mp4" aria-pressed="true">MP4</button>
+<button id="youtube" aria-pressed="false">YouTube</button>
+</div>
+<a id="watch" href="https://youtu.be/FKQU_9r5qaU" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+<a id="download" href="videos/BOLD_mouse_3D.mp4" download>Download MP4 ↓</a>
+</div>
+<div class="caption"><strong id="caption" aria-live="polite">3D brain · Awake vs. anesthesia</strong></div>
 <p id="summary">The same eight mice appear on both sides. The signal rises briefly in awake mice (left) and decreases under isoflurane (right). The white ring marks the DRN.</p>
 </div>
 <aside aria-label="Choose a movie">
 <h2>Three views</h2>
-<a class="choice" aria-current="true" href="videos/BOLD_mouse_3D.mp4" data-title="3D brain · Awake vs. anesthesia">
+<a class="choice" aria-current="true" href="videos/BOLD_mouse_3D.mp4" data-youtube="FKQU_9r5qaU" data-title="3D brain · Awake vs. anesthesia">
 <img width="160" height="90" src="videos/BOLD_mouse_3D.jpg" alt=""><span>3D brain<small>Awake vs. anesthesia</small></span></a>
-<a class="choice" href="videos/BOLD_awake_vs_anesthesia.mp4" data-title="Coronal slices · Awake vs. anesthesia" data-summary="Five coronal slices show the same sessions as the 3D movie. Compare awake mice (top) with the same eight mice under isoflurane (bottom).">
+<a class="choice" href="videos/BOLD_awake_vs_anesthesia.mp4" data-youtube="bL9BfIBf93c" data-title="Coronal slices · Awake vs. anesthesia" data-summary="Five coronal slices show the same sessions as the 3D movie. Compare awake mice (top) with the same eight mice under isoflurane (bottom).">
 <img width="160" height="90" src="videos/BOLD_awake_vs_anesthesia.jpg" alt=""><span>Coronal slices<small>Awake vs. anesthesia</small></span></a>
-<a class="choice" href="videos/BOLD_first_vs_later.mp4" data-title="Repeated stimulation · First vs. later trials" data-summary="In session 1, the first trial (top) evokes a larger average response than trials 2–5 (bottom) in eight awake mice. The color scale here spans ±3%.">
+<a class="choice" href="videos/BOLD_first_vs_later.mp4" data-youtube="VI2wY7ZLvik" data-title="Repeated stimulation · First vs. later trials" data-summary="In session 1, the first trial (top) evokes a larger average response than trials 2–5 (bottom) in eight awake mice. The color scale here spans ±3%.">
 <img width="160" height="90" src="videos/BOLD_first_vs_later.jpg" alt=""><span>Repeated stimulation<small>First vs. later trials</small></span></a>
 <div class="guide"><b>30 seconds each &nbsp;·&nbsp; 4× speed</b>
 <p>Watch from <button data-time="5">0:05</button> for the blue pulse that starts stimulation. The yellow pulse at <button data-time="10">0:10</button> marks its end.</p>

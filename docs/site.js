@@ -3,11 +3,48 @@ const player = byId('player');
 const choices = document.querySelectorAll('.choice');
 choices[0].dataset.summary = byId('summary').textContent;
 
-function playMovie() {
+const embed = byId('embed');
+const mp4 = byId('mp4');
+const youtube = byId('youtube');
+document.querySelector('.source').hidden = false;
+
+function playMovie(start = 0) {
+  if (player.hidden) {
+    // Only contact YouTube after the viewer chooses this source.
+    const choice = document.querySelector('.choice[aria-current]');
+    const frame = document.createElement('iframe');
+    frame.title = choice.dataset.title + ' on YouTube';
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    frame.allowFullscreen = true;
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.src = 'https://www.youtube-nocookie.com/embed/' + choice.dataset.youtube
+      + '?playsinline=1&autoplay=1&start=' + start;
+    embed.replaceChildren(frame);
+    return;
+  }
+  if (start) player.currentTime = start;
   player.play().catch(() => {
     // Native controls remain available if the browser restricts playback.
     player.focus();
   });
+}
+function switchSource(useYouTube) {
+  if (player.hidden === useYouTube) return;
+  player.pause();
+  embed.replaceChildren();
+  player.hidden = useYouTube;
+  mp4.setAttribute('aria-pressed', String(!useYouTube));
+  youtube.setAttribute('aria-pressed', String(useYouTube));
+  player.currentTime = 0;
+  playMovie();
+}
+mp4.onclick = () => switchSource(false);
+youtube.onclick = () => switchSource(true);
+
+function showMovie(start) {
+  playMovie(start);
+  const activePlayer = player.hidden ? embed : player;
+  activePlayer.scrollIntoView({block:'nearest'});
 }
 choices.forEach(choice => choice.addEventListener('click', event => {
   if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -15,19 +52,17 @@ choices.forEach(choice => choice.addEventListener('click', event => {
   if (!choice.hasAttribute('aria-current')) {
     choices.forEach(item => item.removeAttribute('aria-current'));
     choice.setAttribute('aria-current', 'true');
+    byId('watch').href = 'https://youtu.be/' + choice.dataset.youtube;
     player.poster = choice.querySelector('img').src;
     player.src = byId('download').href = choice.href;
     player.setAttribute('aria-label', choice.dataset.title);
     byId('caption').textContent = choice.dataset.title;
     byId('summary').textContent = choice.dataset.summary;
   }
-  playMovie();
-  if (player.getBoundingClientRect().top < 0) player.scrollIntoView({block:'nearest'});
+  showMovie();
 }));
 document.querySelectorAll('[data-time]').forEach(button => button.addEventListener('click', () => {
-  player.currentTime = Number(button.dataset.time);
-  playMovie();
-  player.scrollIntoView({block:'nearest'});
+  showMovie(Number(button.dataset.time));
 }));
 
 const titles = [
