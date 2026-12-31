@@ -14,19 +14,21 @@ We used optogenetic fMRI to map how the mouse brain responds to stimulation of s
 
 ## BOLD videos
 
-[**Watch the 3D mouse brain movie and both coronal movies on GitHub Pages**](https://taiyou.github.io/OptofMRI_5HT/)
+[**Watch all three movies on GitHub Pages**](https://taiyou.github.io/OptofMRI_5HT/#movies) or select a preview to watch the corresponding 30-second movie on YouTube.
 
-[![3D regional BOLD responses in eight mice during wakefulness and isoflurane anesthesia](docs/videos/BOLD_mouse_3D.jpg)](https://taiyou.github.io/OptofMRI_5HT/)
+[![3D regional BOLD responses in eight mice during wakefulness and isoflurane anesthesia](docs/videos/BOLD_mouse_3D.jpg)](https://youtu.be/FKQU_9r5qaU)
 
-The 3D movie compares awake mice (left) with the same mice under isoflurane (right). The white ring marks the dorsal raphe nucleus. [Download 3D MP4 · 1080p](docs/videos/BOLD_mouse_3D.mp4?raw=true)
+The 3D movie compares awake mice (left) with the same mice under isoflurane (right). The white ring marks the dorsal raphe nucleus.
 
-Select a preview below to open the full 30-second video. Warm colors show increases in BOLD signal relative to the 20-second baseline. Cool colors show decreases.
+[Watch in 3D on YouTube](https://youtu.be/FKQU_9r5qaU) · [Download 3D MP4 · 1080p](docs/videos/BOLD_mouse_3D.mp4?raw=true)
+
+Warm colors show increases in BOLD signal relative to the 20-second baseline. Cool colors show decreases.
 
 | Awake vs. isoflurane anesthesia | First vs. later stimulation |
 | :---: | :---: |
-| [![Awake mice show an early increase in regional BOLD signal, while many regions show a decrease under anesthesia.](videos/BOLD_awake_vs_anesthesia.gif)](videos/BOLD_awake_vs_anesthesia.mp4) | [![The first trial evokes a larger BOLD response than the average of trials 2–5 in awake mice.](videos/BOLD_first_vs_later.gif)](videos/BOLD_first_vs_later.mp4) |
+| [![Awake mice show an early increase in regional BOLD signal, while many regions show a decrease under anesthesia.](videos/BOLD_awake_vs_anesthesia.gif)](https://youtu.be/bL9BfIBf93c) | [![The first trial evokes a larger BOLD response than the average of trials 2–5 in awake mice.](videos/BOLD_first_vs_later.gif)](https://youtu.be/VI2wY7ZLvik) |
 | Session 4 (top) and session 3 (bottom), averaged over five trials each. | Session 1, first trial (top) and mean of trials 2–5 (bottom). |
-| [Download MP4 · 1080p](videos/BOLD_awake_vs_anesthesia.mp4?raw=true) | [Download MP4 · 1080p](videos/BOLD_first_vs_later.mp4?raw=true) |
+| [Watch on YouTube](https://youtu.be/bL9BfIBf93c) · [Download MP4 · 1080p](videos/BOLD_awake_vs_anesthesia.mp4?raw=true) | [Watch on YouTube](https://youtu.be/VI2wY7ZLvik) · [Download MP4 · 1080p](videos/BOLD_first_vs_later.mp4?raw=true) |
 
 All three videos show blue-light runs at 4× speed. The colors represent regional means on a [mouse T2 template](https://doi.org/10.1038/s41598-017-00148-1), with no statistical threshold. The trace averages all 28 regions equally. The state comparisons use ±1.25% and the repeated-stimulation movie uses ±3%.
 
