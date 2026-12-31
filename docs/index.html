@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Serotonin across the mouse brain · OptofMRI_5HT</title>
+<meta name="description" content="Explore mouse brain responses to stimulation of dorsal raphe serotonin neurons in three optogenetic fMRI movies, with slides and a poster from SfN 2023.">
+<meta property="og:image" content="https://taiyou.github.io/OptofMRI_5HT/videos/BOLD_mouse_3D.jpg">
+<link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<header><nav aria-label="Main">
+<a class="brand" href="./"><svg width="44" height="32" viewBox="0 0 44 32" aria-hidden="true"><path d="M1 17H9L14 5L20 27L26 10L30 17H40" stroke="#067473" stroke-width="3" stroke-linejoin="round" fill="none"/><circle cx="40" cy="17" r="3.7" fill="#ce5432"/></svg>OptofMRI_5HT</a>
+<a href="#movies">Movies</a><a href="#sfn">SfN 2023</a><a href="#study">Study</a><a class="repo" href="https://github.com/Taiyou/OptofMRI_5HT">GitHub ↗</a>
+</nav></header>
+<main>
+<section id="movies" aria-labelledby="title">
+<div class="kicker">Optogenetic fMRI <span> / </span> Hamada et al. <span> / </span> 2024</div>
+<h1 id="title">Serotonin across the mouse brain</h1>
+<p class="intro">How does the brain respond when serotonin neurons in the dorsal raphe nucleus (DRN) are stimulated? Compare awake mice with the same mice under isoflurane anesthesia.</p>
+<div class="gallery">
+<div class="screen">
+<video id="player" controls playsinline preload="none" aria-label="3D brain, awake and anesthetized mice" poster="videos/BOLD_mouse_3D.jpg" src="videos/BOLD_mouse_3D.mp4"><a href="videos/BOLD_mouse_3D.mp4">Open 3D movie</a></video>
+<div class="caption"><strong id="caption" aria-live="polite">3D brain · Awake vs. anesthesia</strong><a id="download" href="videos/BOLD_mouse_3D.mp4" download>Download MP4 ↓</a></div>
+<p id="summary">The same eight mice appear on both sides. The signal rises briefly in awake mice (left) and decreases under isoflurane (right). The white ring marks the DRN.</p>
+</div>
+<aside aria-label="Choose a movie">
+<h2>Three views</h2>
+<a class="choice" aria-current="true" href="videos/BOLD_mouse_3D.mp4" data-title="3D brain · Awake vs. anesthesia">
+<img width="160" height="90" src="videos/BOLD_mouse_3D.jpg" alt=""><span>3D brain<small>Awake vs. anesthesia</small></span></a>
+<a class="choice" href="videos/BOLD_awake_vs_anesthesia.mp4" data-title="Coronal slices · Awake vs. anesthesia" data-summary="Five coronal slices show the same sessions as the 3D movie. Compare awake mice (top) with the same eight mice under isoflurane (bottom).">
+<img width="160" height="90" src="videos/BOLD_awake_vs_anesthesia.jpg" alt=""><span>Coronal slices<small>Awake vs. anesthesia</small></span></a>
+<a class="choice" href="videos/BOLD_first_vs_later.mp4" data-title="Repeated stimulation · First vs. later trials" data-summary="In session 1, the first trial (top) evokes a larger average response than trials 2–5 (bottom) in eight awake mice. The color scale here spans ±3%.">
+<img width="160" height="90" src="videos/BOLD_first_vs_later.jpg" alt=""><span>Repeated stimulation<small>First vs. later trials</small></span></a>
+<div class="guide"><b>30 seconds each &nbsp;·&nbsp; 4× speed</b>
+<p>Watch from <button data-time="5">0:05</button> for the blue pulse that starts stimulation. The yellow pulse at <button data-time="10">0:10</button> marks its end.</p>
+<div class="key"><span>Lower BOLD</span><i></i><span>Higher BOLD</span></div></div>
+</aside>
+</div>
+<details><summary>How were the movies made?</summary>
+<p>We averaged five blue-light trials per mouse for the awake (session 4) and isoflurane (session 3) comparison. The movies include all eight mice with time series in both sessions. Supplementary Fig. S11 reports seven. The repeated-stimulation movie uses session 1.</p>
+<p>Signals were normalized to the run mean, linearly detrended and referenced to the 20 seconds before each stimulus. Colors show regional means on a <a href="https://doi.org/10.1038/s41598-017-00148-1">mouse T2 template</a> without a statistical threshold. The 3D surfaces follow smoothed region masks. The graph weights all 28 regions equally. We interpolated one-second samples for playback. Color limits are ±1.25% for the state comparison and ±3% for repeated stimulation.</p>
+</details>
+</section>
+<section id="sfn">
+<div class="kicker">Society for Neuroscience <span> / </span> 2023</div>
+<h2>Conference presentations</h2>
+<p class="intro">These materials predate the 2024 publication. See the <a href="#study">journal article</a> for the final results.</p>
+<div class="materials">
+<article>
+<div class="caption"><h3>Slides</h3><a href="materials/SfN2023_VP.pdf">Open PDF · 15 slides ↗</a></div>
+<div id="deck" tabindex="0" role="group" aria-label="Slides, use left and right arrow keys">
+<img id="slide" loading="lazy" src="materials/slides/slide-01.webp" alt="Title and authors of the SfN 2023 presentation" width="1380" height="776">
+<div class="controls"><button id="prev" disabled>← Previous</button><output id="position" aria-live="polite">1 / 15</output><button id="next">Next →</button></div>
+</div>
+</article>
+<article>
+<div class="caption"><h3>Poster</h3><a href="materials/SfN2023_hamada1226_2.pdf">Open PDF · A0 ↗</a></div>
+<a href="materials/SfN2023_hamada1226_2.pdf"><img class="poster" loading="lazy" src="materials/poster.webp" alt="Open the poster on serotonin stimulation, anesthesia and receptor expression in full resolution" width="1344" height="1900"></a>
+</article>
+</div>
+</section>
+<section id="study">
+<div class="kicker">Nature Communications <span> / </span> 15, 4152 (2024)</div>
+<h2><a href="https://doi.org/10.1038/s41467-024-48489-6">Optogenetic activation of dorsal raphe serotonin neurons induces brain-wide activation ↗</a></h2>
+<p>Hiro Taiyo Hamada, Yoshifumi Abe, Norio Takata, Masakazu Taira, Kenji F. Tanaka &amp; Kenji Doya</p>
+<div class="links"><a href="https://doi.org/10.1038/s41467-024-48489-6">Read the paper ↗</a>
+<a href="https://www.biorxiv.org/content/10.1101/2022.08.07.503074v6">bioRxiv preprint ↗</a>
+<a href="https://openneuro.org/datasets/ds005077">OpenNeuro data ↗</a>
+<a href="https://doi.org/10.5281/zenodo.10956557">Zenodo code ↗</a>
+<a href="https://github.com/Taiyou/OptofMRI_5HT#licenses">Licenses ↗</a></div>
+</section>
+</main>
+</body></html>
