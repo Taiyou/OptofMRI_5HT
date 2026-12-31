@@ -10,11 +10,17 @@ Analysis code and processed data for **[Optogenetic activation of dorsal raphe s
 
 We used optogenetic fMRI to map how the mouse brain responds to stimulation of serotonin (5-HT) neurons in the dorsal raphe nucleus (DRN) during wakefulness and under isoflurane anesthesia.
 
-[BOLD videos](#bold-videos) · [Findings](#findings) · [Data](#data) · [Quick start](#quick-start) · [Figure guide](#figure-guide) · [Resources](#resources) · [Citation](#citation) · [Licenses](#licenses) · [DeepWiki](https://deepwiki.com/Taiyou/OptofMRI_5HT/1-overview)
+[Project website](https://taiyou.github.io/OptofMRI_5HT/) · [BOLD videos](#bold-videos) · [SfN 2023 slides and poster](https://taiyou.github.io/OptofMRI_5HT/#sfn) · [Findings](#findings) · [Data](#data) · [Quick start](#quick-start) · [Figure guide](#figure-guide) · [Resources](#resources) · [Citation](#citation) · [Licenses](#licenses) · [DeepWiki](https://deepwiki.com/Taiyou/OptofMRI_5HT/1-overview)
 
 ## BOLD videos
 
-Select a preview to open the full 30-second video. Warm colors show increases in BOLD signal relative to the 20-second baseline. Cool colors show decreases.
+[**Watch the 3D mouse brain movie and both coronal movies on GitHub Pages**](https://taiyou.github.io/OptofMRI_5HT/)
+
+[![3D regional BOLD responses in eight mice during wakefulness and isoflurane anesthesia](docs/videos/BOLD_mouse_3D.jpg)](https://taiyou.github.io/OptofMRI_5HT/)
+
+The 3D movie compares awake mice (left) with the same mice under isoflurane (right). The white ring marks the dorsal raphe nucleus. [Download 3D MP4 · 1080p](docs/videos/BOLD_mouse_3D.mp4?raw=true)
+
+Select a preview below to open the full 30-second video. Warm colors show increases in BOLD signal relative to the 20-second baseline. Cool colors show decreases.
 
 | Awake vs. isoflurane anesthesia | First vs. later stimulation |
 | :---: | :---: |
@@ -22,9 +28,15 @@ Select a preview to open the full 30-second video. Warm colors show increases in
 | Session 4 (top) and session 3 (bottom), averaged over five trials each. | Session 1, first trial (top) and mean of trials 2–5 (bottom). |
 | [Download MP4 · 1080p](videos/BOLD_awake_vs_anesthesia.mp4?raw=true) | [Download MP4 · 1080p](videos/BOLD_first_vs_later.mp4?raw=true) |
 
-Both videos show blue-light runs at 4× speed. The colors represent regional means on a [mouse T2 template](https://doi.org/10.1038/s41598-017-00148-1), with no statistical threshold. The trace averages all 28 regions equally. Each video has its own color scale.
+All three videos show blue-light runs at 4× speed. The colors represent regional means on a [mouse T2 template](https://doi.org/10.1038/s41598-017-00148-1), with no statistical threshold. The trace averages all 28 regions equally. The state comparisons use ±1.25% and the repeated-stimulation movie uses ±3%.
 
-The awake–anesthesia comparison uses all eight transgenic mice with [session 3](data/session3/) and [session 4](data/session4/) time series. Supplementary Fig. S11 reports seven mice. The second video uses all eight transgenic mice in [session 1](data/session1/).
+The awake–anesthesia comparison uses all eight transgenic mice with [session 3](data/session3/) and [session 4](data/session4/) time series. Supplementary Fig. S11 reports seven mice. The repeated-stimulation video uses all eight transgenic mice in [session 1](data/session1/).
+
+### SfN 2023
+
+[Browse the presentation](https://taiyou.github.io/OptofMRI_5HT/#sfn) · [Slides (PDF, 15 pages)](docs/materials/SfN2023_VP.pdf) · [Poster (PDF, A0)](docs/materials/SfN2023_hamada1226_2.pdf)
+
+These conference materials predate the [2024 journal article](https://doi.org/10.1038/s41467-024-48489-6).
 
 ## Findings
 
