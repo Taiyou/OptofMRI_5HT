@@ -109,9 +109,13 @@ See [`AllenAtlasNorm.r`](AllenBrainAtlas/AllenAtlasNorm.r) and [`TemplateNorm..R
 
 ### Motion checks
 
+> [!IMPORTANT]
+> The blue and yellow motion files in [`motion_artefacts/`](motion_artefacts/) were reversed in sessions 2–4 through commit `5162755`. The corrected files match the archived SPM realignment outputs for each mouse and session. Blue corresponds to `rsfMRI_2` and yellow to `rsfMRI_1` in these three sessions. If you downloaded the earlier files, replace both colors before repeating motion checks. Session 1, the fMRI time series and the contrast estimates are unchanged.
+
 Run these commands from the repository root in MATLAB.
 
 ```matlab
+addpath(fullfile(pwd, 'programs'))
 cd motion_artefacts
 run_session1MACheck
 run_session2MACheck

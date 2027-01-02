@@ -13,11 +13,11 @@
 % by Hiro Taiyo Hamada, Araya Inc., 2020/12/02
 
 %% 1. datapath to the 6 motions data
-trans_blue_path = fullfile(pwd, '/sesson2/transgenic/blue');
-trans_yell_path = fullfile(pwd, '/sesson2/transgenic/yellow');
-wildt_blue_path = fullfile(pwd, '/sesson2/WT/blue');
-wildt_yell_path = fullfile(pwd, '//sesson2/WT/yellow');
-savepath        = fullfile(pwd, '/figures/motion_artefacts/sesson2');
+trans_blue_path = fullfile(pwd, '/session2/transgenic/blue');
+trans_yell_path = fullfile(pwd, '/session2/transgenic/yellow');
+wildt_blue_path = fullfile(pwd, '/session2/WT/blue');
+wildt_yell_path = fullfile(pwd, '/session2/WT/yellow');
+savepath        = fullfile(pwd, '/figures/motion_artefacts/session2');
 mkdir(savepath)
 
 
@@ -198,7 +198,7 @@ g.set_text_options('base_size',28)
 g.results.ind_color(1) = 2
 g.results.ind_color(2) = 1
 g.draw();
-g.export('file_name', 'motion_artefact_xyz sesson2', 'export_path', savepath, 'file_type', 'png')
+g.export('file_name', 'motion_artefact_xyz session2', 'export_path', savepath, 'file_type', 'png')
 
 % motion, degree
 clear g
@@ -216,7 +216,7 @@ g.set_text_options('base_size',28)
 g.results.ind_color(1) = 2
 g.results.ind_color(2) = 1
 g.draw();
-g.export('file_name', 'motion_artefact_rot sesson2', 'export_path', savepath, 'file_type', 'png')
+g.export('file_name', 'motion_artefact_rot session2', 'export_path', savepath, 'file_type', 'png')
 
 
 % std
@@ -236,7 +236,7 @@ g.set_text_options('base_size',28)
 g.results.ind_color(1) = 2
 g.results.ind_color(2) = 1
 g.draw();
-g.export('file_name', 'motion_artefact_xyz_stdsesson2', 'export_path', savepath, 'file_type', 'png')
+g.export('file_name', 'motion_artefact_xyz_stdsession2', 'export_path', savepath, 'file_type', 'png')
 
 % motion, degree
 clear g
@@ -254,4 +254,4 @@ g.set_text_options('base_size',28)
 g.results.ind_color(1) = 2
 g.results.ind_color(2) = 1
 g.draw();
-g.export('file_name', 'motion_artefact_rot_stdsesson2', 'export_path', savepath, 'file_type', 'png')
+g.export('file_name', 'motion_artefact_rot_stdsession2', 'export_path', savepath, 'file_type', 'png')
