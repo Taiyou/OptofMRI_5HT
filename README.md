@@ -10,7 +10,7 @@ Analysis code and processed data for **[Optogenetic activation of dorsal raphe s
 
 We used optogenetic fMRI to map how the mouse brain responds to stimulation of serotonin (5-HT) neurons in the dorsal raphe nucleus (DRN) during wakefulness and under isoflurane anesthesia.
 
-[Project website](https://taiyou.github.io/OptofMRI_5HT/) · [BOLD videos](#bold-videos) · [SfN 2023 slides and poster](https://taiyou.github.io/OptofMRI_5HT/#sfn) · [Findings](#findings) · [Data](#data) · [Quick start](#quick-start) · [Figure guide](#figure-guide) · [Resources](#resources) · [Citation](#citation) · [Licenses](#licenses) · [DeepWiki](https://deepwiki.com/Taiyou/OptofMRI_5HT/1-overview)
+[Project website](https://taiyou.github.io/OptofMRI_5HT/) · [BOLD videos](#bold-videos) · [SfN 2023 slides and poster](https://taiyou.github.io/OptofMRI_5HT/#sfn) · [X threads and OIST news](#x-threads-and-oist-news) · [Findings](#findings) · [Data](#data) · [Quick start](#quick-start) · [Figure guide](#figure-guide) · [Resources](#resources) · [Citation](#citation) · [Licenses](#licenses) · [DeepWiki](https://deepwiki.com/Taiyou/OptofMRI_5HT/1-overview)
 
 ## BOLD videos
 
@@ -39,6 +39,15 @@ The awake–anesthesia comparison uses all eight transgenic mice with [session 3
 [Browse the presentation](https://taiyou.github.io/OptofMRI_5HT/#sfn) · [Slides (PDF, 15 pages)](docs/materials/SfN2023_VP.pdf) · [Poster (PDF, A0)](docs/materials/SfN2023_hamada1226_2.pdf)
 
 These conference materials predate the [2024 journal article](https://doi.org/10.1038/s41467-024-48489-6).
+
+## X threads and OIST news
+
+Hiro Taiyo Hamada introduced the [original bioRxiv preprint](https://www.biorxiv.org/content/10.1101/2022.08.07.503074v1) in two X threads. OIST covered the [published study](https://doi.org/10.1038/s41467-024-48489-6) in May 2024.
+
+| Source | English | 日本語 |
+| --- | --- | --- |
+| X · Preprint | [@HiroTaiyoHamada · 12 Aug 2022](https://x.com/HiroTaiyoHamada/status/1557985062175776768) | [@HiroTHamadaJP · 2022年8月9日](https://x.com/HiroTHamadaJP/status/1556945435855446018) |
+| OIST · 24 May 2024 | [What happens when our ‘serotonin center’ is triggered?](https://www.oist.jp/news-center/news/2024/5/24/lighting-brain-what-happens-when-our-serotonin-center-triggered) | [セロトニン中枢が刺激されると何が起こるのか？](https://www.oist.jp/ja/news-center/news/2024/5/24/lighting-brain-what-happens-when-our-serotonin-center-triggered) |
 
 ## Findings
 
