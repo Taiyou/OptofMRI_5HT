@@ -120,7 +120,7 @@ cd ..
 | [MRIcroGL](https://www.nitrc.org/projects/mricrogl/) by Chris Rorden | 3D visualization |
 | [Probabilistic TFCE](https://spisakt.github.io/pTFCE/) by Tamás Spisák [1] | Cluster enhancement |
 | [Allen Brain Atlas](https://portal.brain-map.org/) | Reference atlas, projection density, and receptor gene expression |
-| [Templates for In Vivo Mouse Brain](https://www.nitrc.org/projects/tpm_mouse/) by Keigo Hikishima et al. [2] | Registration and normalization |
+| [Templates for In Vivo Mouse Brain](https://www.nitrc.org/projects/tpm_mouse/) by Keigo Hikishima et al. [2] | Registration and normalization with the [SPM mouse templates](preprocessing_templates/template/) |
 | [CBV optogenetic fMRI dataset](https://doi.org/10.18112/openneuro.ds001541.v1.1.2) and [stimulation timing data](https://doi.org/10.34973/raa0-5z29) | Comparison of functional maps using data from Joanes Grandjean and colleagues |
 
 ## Citation
