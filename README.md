@@ -42,12 +42,13 @@ These conference materials predate the [2024 journal article](https://doi.org/10
 
 ## X threads and OIST news
 
-Hiro Taiyo Hamada introduced the [original bioRxiv preprint](https://www.biorxiv.org/content/10.1101/2022.08.07.503074v1) in two X threads. OIST covered the [published study](https://doi.org/10.1038/s41467-024-48489-6) in May 2024.
+Hiro Taiyo Hamada shared the [original preprint](https://www.biorxiv.org/content/10.1101/2022.08.07.503074v1) and the [published study](https://doi.org/10.1038/s41467-024-48489-6) on X. Post dates are in Japan Standard Time (JST).
 
-| Source | English | 日本語 |
-| --- | --- | --- |
-| X · Preprint | [@HiroTaiyoHamada · 12 Aug 2022](https://x.com/HiroTaiyoHamada/status/1557985062175776768) | [@HiroTHamadaJP · 2022年8月9日](https://x.com/HiroTHamadaJP/status/1556945435855446018) |
-| OIST · 24 May 2024 | [What happens when our ‘serotonin center’ is triggered?](https://www.oist.jp/news-center/news/2024/5/24/lighting-brain-what-happens-when-our-serotonin-center-triggered) | [セロトニン中枢が刺激されると何が起こるのか？](https://www.oist.jp/ja/news-center/news/2024/5/24/lighting-brain-what-happens-when-our-serotonin-center-triggered) |
+| Source | Links |
+| --- | --- |
+| X · bioRxiv preprint | [日本語 · @HiroTHamadaJP · 9 Aug 2022](https://x.com/HiroTHamadaJP/status/1556945435855446018) · [English · @HiroTaiyoHamada · 12 Aug 2022](https://x.com/HiroTaiyoHamada/status/1557985062175776768) |
+| X · *Nature Communications* publication | [日本語 · @HiroTHamadaJP · 17 May 2024](https://x.com/HiroTHamadaJP/status/1791252254907076677) |
+| OIST News · 24 May 2024 | [セロトニン中枢が刺激されると何が起こるのか？](https://www.oist.jp/ja/news-center/news/2024/5/24/lighting-brain-what-happens-when-our-serotonin-center-triggered) · [What happens when our ‘serotonin center’ is triggered?](https://www.oist.jp/news-center/news/2024/5/24/lighting-brain-what-happens-when-our-serotonin-center-triggered) |
 
 ## Findings
 
